@@ -13,6 +13,7 @@ var structTCCState =
     [ "error_jmp_buf", "d4/dea/structTCCState.html#ab0405d1fbc7317ae9b1acf6c6e826d10", null ],
     [ "error_opaque", "d4/dea/structTCCState.html#a1f4fd46b57e2000fdeff307f0ec8c417", null ],
     [ "error_set_jmp_enabled", "d4/dea/structTCCState.html#aac06b26d4205175c007bb68d6d6f927f", null ],
+    [ "exhirom_comp", "d4/dea/structTCCState.html#a453021884630da7ea4928ca210318b1a", null ],
     [ "fastrom_comp", "d4/dea/structTCCState.html#a0eec7ab20ffff410d5b9e80f64bbd697", null ],
     [ "got", "d4/dea/structTCCState.html#a3426111882be235733cc5befb79cdda1", null ],
     [ "got_offsets", "d4/dea/structTCCState.html#a8de8f23bcf6b56d36603d23686345c2c", null ],

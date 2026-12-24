@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"de/dc9/tcclib_8h.html#a084251eb18ccd5c936faa2c39c86ec63":[3,0,0,4,21],
 "de/dc9/tcclib_8h.html#a088e5d122572b7b20bd5abcdda97119e":[3,0,0,4,45],
 "de/dc9/tcclib_8h.html#a0d0a950c2b4e6fba795cb7d8f2e8b8b8":[3,0,0,4,46],
 "de/dc9/tcclib_8h.html#a19546e43db31c3095991b04023b422b2":[3,0,0,4,37],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "index.html#autotoc_md15":[0,1,2],
 "index.html#autotoc_md16":[0,2],
 "index.html#autotoc_md17":[0,3],
-"index.html#autotoc_md18":[0,4],
-"pages.html":[]
+"index.html#autotoc_md18":[0,4]
 };

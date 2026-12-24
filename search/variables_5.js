@@ -17,5 +17,6 @@ var searchData=
   ['error_5ffunc_14',['error_func',['../d4/dea/structTCCState.html#a0a469c377dbf70d13bad768c6fee034c',1,'TCCState']]],
   ['error_5fjmp_5fbuf_15',['error_jmp_buf',['../d4/dea/structTCCState.html#ab0405d1fbc7317ae9b1acf6c6e826d10',1,'TCCState']]],
   ['error_5fopaque_16',['error_opaque',['../d4/dea/structTCCState.html#a1f4fd46b57e2000fdeff307f0ec8c417',1,'TCCState']]],
-  ['error_5fset_5fjmp_5fenabled_17',['error_set_jmp_enabled',['../d4/dea/structTCCState.html#aac06b26d4205175c007bb68d6d6f927f',1,'TCCState']]]
+  ['error_5fset_5fjmp_5fenabled_17',['error_set_jmp_enabled',['../d4/dea/structTCCState.html#aac06b26d4205175c007bb68d6d6f927f',1,'TCCState']]],
+  ['exhirom_5fcomp_18',['exhirom_comp',['../d4/dea/structTCCState.html#a453021884630da7ea4928ca210318b1a',1,'TCCState']]]
 ];
