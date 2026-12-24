@@ -1893,18 +1893,22 @@ static void tcc_output_binary(TCCState *s1, FILE *f, const int *section_order)
                             unique_token,
                             s->name);
                 } else { /* (ROM) .section */
-                    /* a RAM section before set .BASE $00; in ExHiROM, $00:8000
-                       shows the second half of the ROM (bank 64), so the ROM
-                       data (.rodata, strings) must be addressed at $C0 */
-                    if (s1->exhirom_comp)
-                        fprintf(f, ".BASE $C0\n");                    // check for .data section to append to global one
                     if (!strcmp(s->name, ".data"))
                         fprintf(f,
                                 ".SECTION \"%s%s\" APPENDTO \"glob.data\"\n",
                                 unique_token,
                                 s->name);
                     else {
-                        if (s1->hirom_comp)
+                        if (s1->exhirom_comp)
+                            /* ExHiROM: $00:8000 shows the second half of the ROM
+                               (bank 64), the ROM data must be addressed at $C0. The
+                               base is given in the section header and not by a .BASE
+                               line: constify regroups the sections at the end of the
+                               file, but not the .BASE lines, which would then apply
+                               to the RAM sections */
+                            fprintf(f, ".SECTION \"%s\" SEMIFREE ORG $8000 BASE $C0\n",
+                                    s->name);
+                        else if (s1->hirom_comp)
                             fprintf(f, ".SECTION \"%s\" SEMIFREE ORG $8000\n",
                                     s->name); // 09042021
                         else
