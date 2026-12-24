@@ -1893,7 +1893,11 @@ static void tcc_output_binary(TCCState *s1, FILE *f, const int *section_order)
                             unique_token,
                             s->name);
                 } else { /* (ROM) .section */
-                    // check for .data section to append to global one
+                    /* a RAM section before set .BASE $00; in ExHiROM, $00:8000
+                       shows the second half of the ROM (bank 64), so the ROM
+                       data (.rodata, strings) must be addressed at $C0 */
+                    if (s1->exhirom_comp)
+                        fprintf(f, ".BASE $C0\n");                    // check for .data section to append to global one
                     if (!strcmp(s->name, ".data"))
                         fprintf(f,
                                 ".SECTION \"%s%s\" APPENDTO \"glob.data\"\n",

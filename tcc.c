@@ -159,6 +159,7 @@ enum {
     TCC_OPTION_x,
     TCC_OPTION_H,
     TCC_OPTION_F,
+    TCC_OPTION_X,
 };
 
 /**
@@ -202,6 +203,7 @@ static const TCCOption tcc_options[] = {
     {"x", TCC_OPTION_x, TCC_OPTION_HAS_ARG}, /**< Specify input language */
     {"H", TCC_OPTION_H, 0},                  /**< HiRom compiler */
     {"F", TCC_OPTION_F, 0},                  /**< FastRom compiler */
+    {"X", TCC_OPTION_X, 0},                  /**< ExHiRom compiler */
     {NULL},                                  /**< Null-terminated option */
 };
 
@@ -415,6 +417,13 @@ int parse_args(TCCState *s, int argc, char **argv)
                 s->hirom_comp = 1;
                 break;
             case TCC_OPTION_F:
+                s->fastrom_comp = 1;
+                break;
+            case TCC_OPTION_X:
+                /* ExHiROM: same code as HiROM FastROM (.BASE $C0), and the
+                   ROM sections after a RAM section get .BASE $C0 back */
+                s->exhirom_comp = 1;
+                s->hirom_comp = 1;
                 s->fastrom_comp = 1;
                 break;
             case TCC_OPTION_static:

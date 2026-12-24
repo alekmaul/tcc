@@ -497,6 +497,7 @@ struct TCCState
     int hirom_comp;
     /* if true, compile FastRom libraries */
     int fastrom_comp;
+    int exhirom_comp;   /* ExHiROM: ROM data and code only seen at $C0-$FF */
 #ifdef CONFIG_TCC_BCHECK
     /* compile with built-in memory and bounds checker */
     int do_bounds_check;
